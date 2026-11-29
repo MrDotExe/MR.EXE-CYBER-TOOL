@@ -83,5 +83,6 @@ MrDotExe_Cyber_Suite/
 The source files are included separately. Install the dependencies and run `python main.py` to validate the GUI in your environment. This package has not been represented as tested on your specific Windows machine.
 
 ---
+i will update project 
 **MR.DOTEXE // CYBER SUITE**  
 Built for [MrDotExe](https://github.com/MrDotExe)
